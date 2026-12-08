@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f2">
+  <meta name="description" content="Love Birds MM — ချစ်သူနှစ်ယောက်အတွက် နှစ်ပတ်လည်၊ လပတ်လည် အမှတ်တရ စာမျက်နှာလေးများ ဖန်တီးပါ။">
+  <title>Love Birds MM — ချစ်ခြင်းအမှတ်တရ စာမျက်နှာ</title>
+
+  <!-- The site works offline without this optional font request. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23be123c'/%3E%3Cpath d='M32 50 15 33a12 12 0 1 1 17-17 12 12 0 1 1 17 17Z' fill='%23fff1f2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       LANDING VIEW
+       ========================================================= -->
+  <div id="landingView" class="view landing-view">
+    <header class="site-header">
+      <button class="brand brand-button" type="button" data-start-builder aria-label="Love Birds MM ဖန်တီးမှု စတင်ရန်">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M16 27.2 5.9 17.6A6.6 6.6 0 0 1 16 8.3a6.6 6.6 0 0 1 10.1 9.3L16 27.2Z" fill="currentColor"/>
+            <path d="M16.5 20.5c-2.1-2.4-4.5-4.6-4.5-7.1 0-2.2 3-3 4.5-1.1 1.5-1.9 4.5-1.1 4.5 1.1 0 2.5-2.4 4.7-4.5 7.1Z" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="brand-name">Love Birds <b>MM</b></span>
+      </button>
+
+      <nav class="landing-nav" aria-label="ပင်မ လမ်းညွှန်">
+        <a href="#howItWorks">ဘယ်လိုလုပ်မလဲ</a>
+        <a href="#features">အင်္ဂါရပ်များ</a>
+      </nav>
+
+      <button class="btn btn-primary btn-small" type="button" data-start-builder>စတင်မယ်</button>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy">
+          <span class="eyebrow"><span aria-hidden="true">💞</span> ချစ်သူနှစ်ယောက်အတွက်</span>
+          <h1>ချစ်ခြင်းရဲ့ <span class="text-rose">အမှတ်တရလေးတွေ</span> ကို လှလှပပ သိမ်းဆည်းလိုက်ပါ</h1>
+          <p class="hero-lead">
+            မင်းတို့နှစ်ယောက်ရဲ့ ချစ်ခြင်းအစ၊ အမှတ်တရပုံတွေနဲ့ နှလုံးသားထဲက
+            စကားလေးတွေကို မိနစ်ပိုင်းအတွင်း လှပတဲ့ အမှတ်တရစာမျက်နှာလေးအဖြစ် ဖန်တီးနိုင်ပါတယ်။
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" type="button" data-start-builder>
+              <span aria-hidden="true">💌</span> ကိုယ့်အမှတ်တရ ဖန်တီးမယ်
+            </button>
+            <button class="btn btn-secondary btn-large" type="button" data-demo-preview>
+              နမူနာလေးကြည့်မယ်
+            </button>
+          </div>
+          <ul class="trust-list" aria-label="အသုံးပြုမှု အချက်အလက်များ">
+            <li><span aria-hidden="true">✓</span> အခမဲ့</li>
+            <li><span aria-hidden="true">✓</span> မိုဘိုင်းနဲ့ရ</li>
+            <li><span aria-hidden="true">✓</span> အင်တာနက်မလိုဘူး</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="နမူနာ အမှတ်တရစာမျက်နှာ">
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <div class="hero-sparkle sparkle-one" aria-hidden="true">✦</div>
+          <div class="hero-sparkle sparkle-two" aria-hidden="true">✧</div>
+          <div class="hero-sparkle sparkle-three" aria-hidden="true">♡</div>
+
+          <div class="hero-polaroid hero-polaroid-main">
+            <div class="hero-art" id="heroArtMain"></div>
+            <p id="heroCaptionMain">ပထမဆုံး တွေ့ခဲ့တဲ့နေ့</p>
+          </div>
+
+          <div class="hero-polaroid hero-polaroid-small">
+            <div class="hero-art" id="heroArtSmall"></div>
+            <p id="heroCaptionSmall">မွေးနေ့ကိတ်လေးနဲ့</p>
+          </div>
+
+          <article class="hero-memory-card">
+            <div class="mini-avatar-row" aria-hidden="true">
+              <span class="mini-avatar" id="heroInitial1">မ</span>
+              <span class="mini-avatar mini-avatar-alt" id="heroInitial2">သ</span>
+              <span class="mini-heart-bubble">♥</span>
+            </div>
+            <p class="hero-card-kicker">ကျွန်တော်တို့ရဲ့ ဇာတ်လမ်း</p>
+            <h2 id="heroNames">မင်းထက် <span>+</span> သဇင်</h2>
+            <div class="hero-counter">
+              <span>အတူရှိခဲ့တာ</span>
+              <strong id="heroCounter">၄ နှစ် ၉ လ ၂၃ ရက်</strong>
+            </div>
+            <p class="hero-since" id="heroSince">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂ ကတည်းက</p>
+            <div class="hero-card-footer">
+              <span>💞 ထာဝရအမှတ်တရ</span>
+              <span aria-hidden="true">♡</span>
+            </div>
+          </article>
+
+          <div class="floating-note">
+            <span aria-hidden="true">💌</span>
+            <span>ချစ်စာလေး တစ်စောင်</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block container" id="howItWorks">
+        <div class="section-heading center">
+          <span class="eyebrow">အလွယ်တကူ ဖန်တီးနိုင်တယ်</span>
+          <h2>အဆင့် ၅ ဆင့်နဲ့ သင့်ဇာတ်လမ်းလေး</h2>
+          <p>နာမည်နဲ့ ရက်စွဲလေးကနေ စပြီး အမှတ်တရစာမျက်နှာတစ်ခု ဖြစ်လာတဲ့အထိ။</p>
+        </div>
+        <div class="steps-showcase">
+          <article class="showcase-card">
+            <span class="showcase-number">၁</span>
+            <span class="showcase-icon" aria-hidden="true">💑</span>
+            <h3>မိတ်ဆက်ပေးပါ</h3>
+            <p>နှစ်ယောက်ရဲ့ နာမည်နဲ့ စတင်ခဲ့တဲ့နေ့ကို ထည့်လိုက်ပါ။</p>
+          </article>
+          <article class="showcase-card">
+            <span class="showcase-number">၂</span>
+            <span class="showcase-icon" aria-hidden="true">📸</span>
+            <h3>ပုံလေးတွေ ထည့်ပါ</h3>
+            <p>အမှတ်တရပုံတွေကို ပိုလာရွိုက်ပုံစံနဲ့ စီစဉ်ပါ။</p>
+          </article>
+          <article class="showcase-card">
+            <span class="showcase-number">၃</span>
+            <span class="showcase-icon" aria-hidden="true">💌</span>
+            <h3>စကားလေးတွေ ရေးပါ</h3>
+            <p>ချစ်စရာ၊ ရယ်စရာ ဒါမှမဟုတ် ကဗျာဆန်တဲ့ စာလေးတွေ ရေးပါ။</p>
+          </article>
+          <article class="showcase-card">
+            <span class="showcase-number">၄</span>
+            <span class="showcase-icon" aria-hidden="true">🎨</span>
+            <h3>အလှဆင်ပါ</h3>
+            <p>အရောင်နဲ့ ဖွင့်ပုံစံလေးကို သင့်စိတ်ကြိုက် ရွေးပါ။</p>
+          </article>
+          <article class="showcase-card">
+            <span class="showcase-number">၅</span>
+            <span class="showcase-icon" aria-hidden="true">💞</span>
+            <h3>မျှဝေလိုက်ပါ</h3>
+            <p>အံ့သြဖွယ်အချိန်လေးသတ်မှတ်ပြီး ချစ်သူဆီ ပို့လိုက်ပါ။</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block container" id="features">
+        <div class="feature-panel">
+          <div class="section-heading">
+            <span class="eyebrow">ဘာတွေ ပါဝင်မလဲ</span>
+            <h2>ချစ်ခြင်းတွေကို ခံစားရအောင် ဖန်တီးထားတယ်</h2>
+            <p>စကားလုံးတွေတင်မကဘဲ ကြည့်ရတာ နှစ်သက်စရာ အမှတ်တရစာမျက်နှာလေး ဖြစ်လာပါမယ်။</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">🌷</span>
+              <h3>လှပတဲ့ အပြင်အဆင်များ</h3>
+              <p>ဂန္ထဝင်၊ ပန်းပွင့်နဲ့ ညကောင်းကင် — သုံးမျိုးထဲက ရွေးနိုင်ပါတယ်။</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">💌</span>
+              <h3>ဖွင့်ကြည့်ရတာ စိတ်လှုပ်ရှား</h3>
+              <p>စာအိတ်ဖွင့်သလို ဒါမှမဟုတ် စာလိပ်ဖြေသလို အံ့သြဖွယ် ဖွင့်ပုံစံနှစ်မျိုး။</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">📱</span>
+              <h3>မိုဘိုင်းအတွက် သက်တောင့်သက်သာ</h3>
+              <p>ဖုန်းမှာဖြစ်စေ၊ ကွန်ပျူတာမှာဖြစ်စေ လှလှပပပြပါတယ်။</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">🔒</span>
+              <h3>ကိုယ်ပိုင်အမှတ်တရများ</h3>
+              <p>ပုံတွေကို ဘရောက်ဇာထဲမှာသာ ဖတ်ပြပြီး ဘယ်နေရာကိုမှ မပို့ပါဘူး။</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band container">
+        <div class="cta-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>♡</span></div>
+        <span class="cta-kicker">သင့်ချစ်သူကို အံ့သြစေဖို့</span>
+        <h2>အခုပဲ သင့်ဇာတ်လမ်းလေးကို စတင်ပါ</h2>
+        <p>နှစ်မိနစ်လောက်ပဲ အချိန်ယူပြီး သူဘဝထဲက နေ့တစ်နေ့ကို လှလှပပဖြစ်စေလိုက်ပါ။</p>
+        <button class="btn btn-light btn-large" type="button" data-start-builder>
+          <span aria-hidden="true">💕</span> အမှတ်တရ စတင်ဖန်တီးမယ်
+        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M16 27.2 5.9 17.6A6.6 6.6 0 0 1 16 8.3a6.6 6.6 0 0 1 10.1 9.3L16 27.2Z" fill="currentColor"/>
+            <path d="M16.5 20.5c-2.1-2.4-4.5-4.6-4.5-7.1 0-2.2 3-3 4.5-1.1 1.5-1.9 4.5-1.1 4.5 1.1 0 2.5-2.4 4.7-4.5 7.1Z" fill="#fff"/>
+          </svg>
+        </span>
+        <div>
+          <strong>Love Birds MM</strong>
+          <p>ချစ်ခြင်းတွေကို ဒီနေရာမှာ ထာဝရသိမ်းဆည်းပါ။</p>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 Love Birds MM · ချစ်သူများအတွက် ချစ်စရာ လက်ဆောင်</p>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       BUILDER VIEW
+       ========================================================= -->
+  <section id="builderView" class="view builder-view" hidden>
+    <header class="builder-header">
+      <button class="brand brand-button" type="button" data-back-landing aria-label="ပင်မစာမျက်နှာသို့">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M16 27.2 5.9 17.6A6.6 6.6 0 0 1 16 8.3a6.6 6.6 0 0 1 10.1 9.3L16 27.2Z" fill="currentColor"/>
+            <path d="M16.5 20.5c-2.1-2.4-4.5-4.6-4.5-7.1 0-2.2 3-3 4.5-1.1 1.5-1.9 4.5-1.1 4.5 1.1 0 2.5-2.4 4.7-4.5 7.1Z" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="brand-name">Love Birds <b>MM</b></span>
+      </button>
+      <span class="builder-header-title">အမှတ်တရ စာမျက်နှာ ဖန်တီးနေသည်</span>
+      <button class="btn btn-ghost btn-small" type="button" data-back-landing>
+        <span aria-hidden="true">←</span> ပင်မသို့
+      </button>
+    </header>
+
+    <div class="builder-shell">
+      <div class="wizard-top">
+        <div class="progress-meta">
+          <span class="progress-step" id="stepCounter">အဆင့် ၁ / ၅</span>
+          <span class="progress-title" id="stepTitleText">မိတ်ဆက်</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="ဖန်တီးမှု တိုးတက်မှု" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" id="progressBar">
+          <span id="progressFill"></span>
+        </div>
+        <nav class="stepper" id="stepper" aria-label="ဖန်တီးမှု အဆင့်များ">
+          <button class="step-dot is-active" type="button" data-step-target="1" aria-current="step">
+            <span class="step-dot-number">၁</span><small>မိတ်ဆက်</small>
+          </button>
+          <button class="step-dot" type="button" data-step-target="2" disabled>
+            <span class="step-dot-number">၂</span><small>ဓာတ်ပုံ</small>
+          </button>
+          <button class="step-dot" type="button" data-step-target="3" disabled>
+            <span class="step-dot-number">၃</span><small>စကားလုံး</small>
+          </button>
+          <button class="step-dot" type="button" data-step-target="4" disabled>
+            <span class="step-dot-number">၄</span><small>အလှဆင်</small>
+          </button>
+          <button class="step-dot" type="button" data-step-target="5" disabled>
+            <span class="step-dot-number">၅</span><small>မျှဝေ</small>
+          </button>
+        </nav>
+      </div>
+
+      <div class="builder-grid">
+        <form id="wizardForm" class="wizard-form" novalidate>
+          <!-- STEP 1 -->
+          <section class="step-panel is-active" data-step-panel="1" aria-labelledby="step1Title">
+            <div class="step-heading">
+              <span class="step-kicker">အဆင့် ၁</span>
+              <h2 id="step1Title">ချစ်ခြင်းရဲ့ အစကို ပြောပြပါ</h2>
+              <p>နှစ်ယောက်ရဲ့ နာမည်နဲ့ စတင်ခဲ့တဲ့နေ့ကို ထည့်ပေးပါ။</p>
+            </div>
+
+            <fieldset class="field-group">
+              <legend class="field-label">အထိမ်းအမှတ်အမျိုးအစား</legend>
+              <div class="choice-grid moment-choice-grid">
+                <label class="choice-card">
+                  <input class="choice-input" type="radio" name="moment" value="anniversary" checked>
+                  <span class="choice-inner">
+                    <span class="choice-icon" aria-hidden="true">🥂</span>
+                    <span class="choice-copy">
+                      <strong>နှစ်ပတ်လည်</strong>
+                      <small>နှစ်စဉ် ကျင်းပတဲ့ ချစ်ခြင်းအထိမ်းအမှတ်</small>
+                    </span>
+                    <span class="choice-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input class="choice-input" type="radio" name="moment" value="monthsary">
+                  <span class="choice-inner">
+                    <span class="choice-icon" aria-hidden="true">🌙</span>
+                    <span class="choice-copy">
+                      <strong>လပတ်လည်</strong>
+                      <small>လတိုင်း ပြန်လည်ကျင်းပတဲ့ အထိမ်းအမှတ်</small>
+                    </span>
+                    <span class="choice-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="nameOne">မင်းရဲ့ နာမည်</label>
+                <input class="text-input" type="text" id="nameOne" name="nameOne" maxlength="24" autocomplete="name" placeholder="ဥပမာ — မင်းထက်" aria-describedby="nameOneError">
+                <p class="field-error" id="nameOneError" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="nameTwo">ချစ်သူရဲ့ နာမည်</label>
+                <input class="text-input" type="text" id="nameTwo" name="nameTwo" maxlength="24" autocomplete="off" placeholder="ဥပမာ — သဇင်" aria-describedby="nameTwoError">
+                <p class="field-error" id="nameTwoError" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="startDate">ချစ်ခြင်းစတင်ခဲ့တဲ့နေ့</label>
+              <input class="text-input date-input" type="date" id="startDate" name="startDate" aria-describedby="startDateHint startDateError">
+              <p class="field-hint" id="startDateHint">ဒီနေ့ကစပြီး အတူရှိခဲ့တာကို အလိုအလျောက် တွက်ပြပါမယ်။</p>
+              <p class="field-error" id="startDateError" aria-live="polite"></p>
+            </div>
+
+            <div class="together-card">
+              <div class="together-icon" aria-hidden="true">💞</div>
+              <div class="together-copy">
+                <span>အတူရှိခဲ့တာ</span>
+                <strong id="liveCounter" aria-live="polite">၄ နှစ် ၉ လ ၂၃ ရက်</strong>
+                <small id="liveDate">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂ ကတည်းက</small>
+              </div>
+              <span class="together-heart" aria-hidden="true">♥</span>
+            </div>
+
+            <div class="step-footer">
+              <span></span>
+              <button class="btn btn-primary" type="button" data-next-step="1">ပုံလေးတွေ ထည့်ရန် <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <!-- STEP 2 -->
+          <section class="step-panel" data-step-panel="2" aria-labelledby="step2Title" hidden>
+            <div class="step-heading">
+              <span class="step-kicker">အဆင့် ၂</span>
+              <h2 id="step2Title">အမှတ်တရပုံလေးတွေ ထည့်ပါ</h2>
+              <p>ပထမဆုံးတွေ့ခဲ့တဲ့နေ့၊ ခရီးသွားခဲ့တဲ့နေ့ စသဖြင့် သိမ်းထားချင်တဲ့ ပုံလေးတွေကို ရွေးပါ။</p>
+            </div>
+
+            <button class="upload-zone" type="button" id="uploadZone">
+              <span class="upload-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                  <path d="M24 33V12m0 0-8 8m8-8 8 8M10 30v5a5 5 0 0 0 5 5h18a5 5 0 0 0 5-5v-5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="upload-title">ပုံရွေးချယ်ရန်</span>
+              <span class="upload-sub">သို့မဟုတ် ဒီနေရာကို ဖိဆွဲထည့်ပါ</span>
+              <span class="upload-meta">JPG သို့မဟုတ် PNG · အများဆုံး ၈ ပုံ</span>
+            </button>
+            <input type="file" id="photoInput" accept="image/*" multiple hidden aria-label="ဓာတ်ပုံများ ရွေးချယ်ရန်">
+
+            <div class="photo-list-head">
+              <h3>သင့်ပုံများ</h3>
+              <span class="count-pill" id="photoCount">၄ ပုံ</span>
+            </div>
+
+            <div class="photo-editor-list" id="photoEditorList"></div>
+
+            <div class="soft-note">
+              <span aria-hidden="true">💡</span>
+              <p>ပုံမထည့်ရင် နမူနာပုံလေးတွေ အလိုအလျောက် ပါဝင်ပါမယ်။ ပုံတစ်ပုံချင်းစီအောက်မှာ စာလေးရေးနိုင်ပါတယ်။</p>
+            </div>
+
+            <div class="step-footer">
+              <button class="btn btn-secondary" type="button" data-back-step="2"><span aria-hidden="true">←</span> နောက်သို့</button>
+              <button class="btn btn-primary" type="button" data-next-step="2">စကားလေးတွေ ရေးရန် <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <!-- STEP 3 -->
+          <section class="step-panel" data-step-panel="3" aria-labelledby="step3Title" hidden>
+            <div class="step-heading">
+              <span class="step-kicker">အဆင့် ၃</span>
+              <h2 id="step3Title">နှလုံးသားထဲက စကားလေးတွေ</h2>
+              <p>စာသုံးစောင် ရေးပါ။ စကားလုံးမရှိရင် နမူနာစာလေးတွေကို သုံးလို့ရပါတယ်။</p>
+            </div>
+
+            <div class="tone-header">
+              <div>
+                <span class="field-label">ဘယ်လိုအသံလေးနဲ့ ရေးမယ်လဲ</span>
+                <div class="tone-picker" id="tonePicker" aria-label="စာရေးဟန် ရွေးချယ်ရန်">
+                  <button class="tone-btn is-active" type="button" data-tone="sweet" aria-pressed="true">🥰 ချစ်စရာ</button>
+                  <button class="tone-btn" type="button" data-tone="funny" aria-pressed="false">😄 ရယ်စရာ</button>
+                  <button class="tone-btn" type="button" data-tone="poetic" aria-pressed="false">🌙 ကဗျာဆန်</button>
+                </div>
+              </div>
+              <button class="btn btn-secondary btn-small inspire-btn" type="button" id="inspireBtn">
+                <span aria-hidden="true">✨</span> စိတ်ကူးရအောင်
+              </button>
+            </div>
+            <p class="field-hint tone-note">တစ်ခုရွေးလိုက်တာနဲ့ နမူနာစာလေးတွေ ပြောင်းပေးပါမယ်။</p>
+
+            <div class="prompt-list">
+              <div class="prompt-field">
+                <label for="messageOne">
+                  <span class="prompt-number">၁</span>
+                  <span><strong>စတင်တွေ့ခဲ့တဲ့နေ့အကြောင်း</strong><small>ပထမဆုံး ခံစားခဲ့ရတဲ့ အရသာလေး</small></span>
+                </label>
+                <textarea id="messageOne" maxlength="280" placeholder="ဒီနေ့အကြောင်း ချစ်စရာလေး ရေးပါ..."></textarea>
+              </div>
+              <div class="prompt-field">
+                <label for="messageTwo">
+                  <span class="prompt-number">၂</span>
+                  <span><strong>မင်းကြောင့် ပြောင်းလဲသွားတာ</strong><small>သူရှိတဲ့အတွက် ပိုလှသွားတဲ့ အရာ</small></span>
+                </label>
+                <textarea id="messageTwo" maxlength="280" placeholder="သူကြောင့် ဘာတွေပြောင်းသွားလဲ ရေးပါ..."></textarea>
+              </div>
+              <div class="prompt-field">
+                <label for="messageThree">
+                  <span class="prompt-number">၃</span>
+                  <span><strong>နောက်လျှောက်လမ်းအတွက် ကတိ</strong><small>အတူဆက်လျှောက်မယ့် စကားလေး</small></span>
+                </label>
+                <textarea id="messageThree" maxlength="280" placeholder="နောက်နှစ်တွေအတွက် ကတိစကားလေး ရေးပါ..."></textarea>
+              </div>
+            </div>
+            <p class="field-error" id="messagesError" aria-live="polite"></p>
+
+            <div class="step-footer">
+              <button class="btn btn-secondary" type="button" data-back-step="3"><span aria-hidden="true">←</span> နောက်သို့</button>
+              <button class="btn btn-primary" type="button" data-next-step="3">အလှဆင်ရန် <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <!-- STEP 4 -->
+          <section class="step-panel" data-step-panel="4" aria-labelledby="step4Title" hidden>
+            <div class="step-heading">
+              <span class="step-kicker">အဆင့် ၄</span>
+              <h2 id="step4Title">ပုံပြင်လေးကို အလှဆင်မယ်</h2>
+              <p>သင့်ချစ်သူ ကြည့်တဲ့အခါ ခံစားရမယ့် အငွေ့အသက်လေးကို ရွေးပါ။</p>
+            </div>
+
+            <fieldset class="field-group">
+              <legend class="field-label">အရောင်အသွေး</legend>
+              <div class="option-grid theme-grid" id="themeOptions">
+                <label class="option-card">
+                  <input class="option-input" type="radio" name="theme" value="classic" checked>
+                  <span class="option-inner theme-option">
+                    <span class="theme-swatch swatch-classic" aria-hidden="true">
+                      <span class="swatch-card"></span>
+                      <span class="swatch-heart">♥</span>
+                    </span>
+                    <span class="option-copy">
+                      <strong>ဂန္ထဝင်</strong>
+                      <small>နူးညံ့ပြီး ခန့်ညားတဲ့ ပန်းရောင်ခြယ်</small>
+                    </span>
+                    <span class="option-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input class="option-input" type="radio" name="theme" value="floral">
+                  <span class="option-inner theme-option">
+                    <span class="theme-swatch swatch-floral" aria-hidden="true">
+                      <span class="swatch-flower">✿</span>
+                      <span class="swatch-flower two">❀</span>
+                    </span>
+                    <span class="option-copy">
+                      <strong>ပန်းပွင့်</strong>
+                      <small>နွေးထွေးပြီး လန်းဆန်းတဲ့ ပန်းခင်းလို</small>
+                    </span>
+                    <span class="option-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input class="option-input" type="radio" name="theme" value="night">
+                  <span class="option-inner theme-option">
+                    <span class="theme-swatch swatch-night" aria-hidden="true">
+                      <span class="swatch-moon">☾</span>
+                      <span class="swatch-star">✦</span>
+                    </span>
+                    <span class="option-copy">
+                      <strong>ညကောင်းကင်</strong>
+                      <small>ကြယ်တွေနဲ့ လင်းလက်တဲ့ ညအလှ</small>
+                    </span>
+                    <span class="option-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend class="field-label">ဖွင့်ကြည့်ပုံစံ</legend>
+              <div class="option-grid reveal-grid" id="revealOptions">
+                <label class="option-card">
+                  <input class="option-input" type="radio" name="reveal" value="envelope" checked>
+                  <span class="option-inner reveal-option">
+                    <span class="reveal-illustration envelope-mini" aria-hidden="true">
+                      <span class="mini-flap"></span>
+                      <span class="mini-seal">♥</span>
+                    </span>
+                    <span class="option-copy">
+                      <strong>စာအိတ်လေး</strong>
+                      <small>စာအိတ်ဖွင့်ပြီး ချစ်စာလေးတွေ ဖတ်မယ်</small>
+                    </span>
+                    <span class="option-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input class="option-input" type="radio" name="reveal" value="scroll">
+                  <span class="option-inner reveal-option">
+                    <span class="reveal-illustration scroll-mini" aria-hidden="true">
+                      <span class="mini-rod top"></span>
+                      <span class="mini-scroll-paper">✦</span>
+                      <span class="mini-rod bottom"></span>
+                    </span>
+                    <span class="option-copy">
+                      <strong>စာလိပ်ပုံပြင်</strong>
+                      <small>စာလိပ်လေးဖြေပြီး အမှတ်တရတွေ ကြည့်မယ်</small>
+                    </span>
+                    <span class="option-check" aria-hidden="true">✓</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <label class="music-card" for="musicToggle">
+              <span class="music-icon" aria-hidden="true">🎵</span>
+              <span class="music-copy">
+                <strong>နောက်ခံဂီတ</strong>
+                <small>ချစ်စရာ ဂီတလေးနဲ့ ဖွင့်ကြည့်မယ်</small>
+                <span class="music-note">အသံဖိုင် မပါဝင်ပါ — နမူနာ ခလုတ်သာ</span>
+              </span>
+              <span class="switch">
+                <input type="checkbox" id="musicToggle" role="switch">
+                <span class="switch-track" aria-hidden="true"><span></span></span>
+              </span>
+            </label>
+
+            <div class="step-footer">
+              <button class="btn btn-secondary" type="button" data-back-step="4"><span aria-hidden="true">←</span> နောက်သို့</button>
+              <button class="btn btn-primary" type="button" data-next-step="4">မျှဝေရန် <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <!-- STEP 5 -->
+          <section class="step-panel" data-step-panel="5" aria-labelledby="step5Title" hidden>
+            <div class="step-heading">
+              <span class="step-kicker">အဆင့် ၅</span>
+              <h2 id="step5Title">အံ့သြဖွယ်အမှတ်တရ ဖန်တီးပြီးပါပြီ</h2>
+              <p>အပြည့်အစုံ ကြည့်ပြီး သင့်ချစ်သူဆီ မျှဝေလိုက်ပါ။</p>
+            </div>
+
+            <div class="preview-launch">
+              <div class="preview-launch-heart" aria-hidden="true">💌</div>
+              <div>
+                <span class="launch-kicker">အဆင်သင့်ဖြစ်နေပါပြီ</span>
+                <h3>သင့်အမှတ်တရ စာမျက်နှာ</h3>
+                <p>စာအိတ်လေးဖွင့်ပြီး ချစ်ခြင်းအမှတ်တရတွေကို ကြည့်ရှုနိုင်ပါတယ်။</p>
+              </div>
+              <button class="btn btn-light" type="button" data-open-preview>
+                အပြည့်အစုံ ကြည့်မယ် <span aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <div class="share-grid">
+              <div class="share-card">
+                <div class="share-card-heading">
+                  <span class="share-card-icon" aria-hidden="true">⏰</span>
+                  <div>
+                    <h3>အံ့သြဖွယ်အချိန်</h3>
+                    <p>ချစ်သူဆီ ရောက်စေချင်တဲ့ အချိန်လေးကို မှတ်ထားပါ။</p>
+                  </div>
+                </div>
+                <label class="field-label" for="surpriseAt">အချိန်သတ်မှတ်မယ် <span class="optional-label">(ရွေးချယ်နိုင်)</span></label>
+                <input class="text-input date-input" type="datetime-local" id="surpriseAt">
+                <div class="schedule-summary" id="scheduleSummary" hidden>
+                  <span aria-hidden="true">✨</span>
+                  <span id="scheduleText"></span>
+                </div>
+                <button class="text-button" type="button" id="clearSchedule" hidden>သတ်မှတ်ချိန် ဖျက်မယ်</button>
+              </div>
+
+              <div class="share-card">
+                <div class="share-card-heading">
+                  <span class="share-card-icon" aria-hidden="true">🔗</span>
+                  <div>
+                    <h3>မျှဝေရန် လင့်ခ်</h3>
+                    <p>ဒီလင့်ခ်လေးကို ကူးယူပြီး ချစ်သူဆီ ပို့လိုက်ပါ။</p>
+                  </div>
+                </div>
+                <label class="sr-only" for="shareLink">မျှဝေရန် လင့်ခ်</label>
+                <div class="link-row">
+                  <input class="text-input share-link-input" type="text" id="shareLink" readonly>
+                  <button class="btn btn-primary btn-copy" type="button" id="copyLink">
+                    <span aria-hidden="true">⧉</span> ကူးယူ
+                  </button>
+                </div>
+                <p class="field-hint">နမူနာလင့်ခ်သာဖြစ်ပြီး တကယ့်ဆာဗာမှာ သိမ်းဆည်းထားခြင်း မရှိပါ။</p>
+                <div class="qr-block">
+                  <div class="qr-box" id="qrPlaceholder" aria-label="QR နမူနာ"></div>
+                  <div class="qr-copy">
+                    <strong>QR နမူနာ</strong>
+                    <p>ဖုန်းနဲ့ စကင်ဖတ်ရန် နမူနာ ကုဒ်လေးပါ။</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button class="btn btn-secondary" type="button" data-back-step="5"><span aria-hidden="true">←</span> နောက်သို့</button>
+              <button class="btn btn-primary" type="button" data-open-preview>အပြည့်အစုံ ကြည့်မယ် <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+        </form>
+
+        <!-- LIVE MINI PREVIEW -->
+        <aside class="preview-rail" aria-label="တိုက်ရိုက် နမူနာ">
+          <div class="rail-heading">
+            <span><span aria-hidden="true">✨</span> တိုက်ရိုက် နမူနာ</span>
+            <small id="railStepLabel">အဆင့် ၁</small>
+          </div>
+          <div class="mini-phone" id="miniPreview" data-theme="classic">
+            <div class="mini-status">
+              <span>Love Birds MM</span>
+              <span class="mini-status-heart" aria-hidden="true">♥</span>
+            </div>
+            <div class="mini-content">
+              <span class="mini-moment" id="miniMoment">နှစ်ပတ်လည်</span>
+              <h3 id="miniNames">မင်းထက် + သဇင်</h3>
+              <p class="mini-date" id="miniDate">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂</p>
+              <div class="mini-counter">
+                <small>အတူရှိခဲ့တာ</small>
+                <strong id="miniCounter">၄ နှစ် ၉ လ ၂၃ ရက်</strong>
+              </div>
+              <div class="mini-photo-wrap" id="miniPhoto"></div>
+              <p class="mini-caption" id="miniCaption">ပထမဆုံး တွေ့ခဲ့တဲ့နေ့</p>
+              <p class="mini-message" id="miniMessage">မင်းနဲ့ တွေ့ခဲ့တဲ့နေ့ကစပြီး ကိုယ့်ဘဝက ပိုလှလာတယ်။</p>
+              <div class="mini-footer">
+                <span aria-hidden="true">💞</span>
+                <span>ချစ်ခြင်းအမှတ်တရ</span>
+              </div>
+            </div>
+          </div>
+          <p class="rail-note">သင့်ရွေးချယ်မှုတိုင်း ချက်ချင်း ပြောင်းလဲပါမယ်။</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FINAL MEMORY VIEW
+       ========================================================= -->
+  <section id="memoryView" class="memory-view" data-theme="classic" data-reveal="envelope" aria-label="သင့်အမှတ်တရ စာမျက်နှာ" hidden>
+    <div class="memory-bg" aria-hidden="true">
+      <div class="memory-decor" id="memoryDecor"></div>
+    </div>
+
+    <div class="memory-toolbar">
+      <button class="memory-tool" type="button" id="closeMemory"><span aria-hidden="true">←</span> ပြင်မယ်</button>
+      <span class="memory-brand">Love Birds <b>MM</b></span>
+      <button class="memory-tool memory-music" type="button" id="memoryMusic" aria-pressed="false" aria-label="ဂီတဖွင့်ရန်">
+        <span aria-hidden="true">♪</span>
+      </button>
+    </div>
+
+    <!-- Opening scene -->
+    <div class="reveal-scene" id="revealScene">
+      <div class="opening-copy">
+        <span class="opening-kicker" id="openingKicker">နှစ်ပတ်လည် အမှတ်တရ</span>
+        <h1>မင်းအတွက် စာလေးတစ်စောင်</h1>
+        <p id="openingSub">မင်းထက် နဲ့ သဇင် အတွက်</p>
+      </div>
+
+      <div class="envelope-stage" aria-hidden="true">
+        <div class="envelope">
+          <div class="env-back"></div>
+          <div class="env-letter">
+            <span class="env-letter-heart">♡</span>
+            <p id="envelopeNames">မင်းထက် &amp; သဇင်</p>
+            <small id="envelopeDate">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂</small>
+            <span class="env-letter-line">ချစ်ခြင်းအမှတ်တရ</span>
+          </div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="env-seal">♥</div>
+        </div>
+      </div>
+
+      <div class="scroll-stage" aria-hidden="true">
+        <div class="scroll-top-rod"></div>
+        <div class="scroll-paper">
+          <span class="scroll-star">✦</span>
+          <p id="scrollNames">မင်းထက် &amp; သဇင်</p>
+          <small id="scrollDate">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂</small>
+          <span class="scroll-script">ချစ်ခြင်းအမှတ်တရ</span>
+          <span class="scroll-line"></span>
+          <span class="scroll-love">♡</span>
+        </div>
+        <div class="scroll-bottom-rod"></div>
+      </div>
+
+      <button class="btn btn-primary btn-open-letter" type="button" id="openLetterBtn">
+        <span aria-hidden="true">💌</span> စာအိတ်လေးဖွင့်မယ်
+      </button>
+      <p class="open-hint">ချစ်စာလေးကို ဖွင့်ကြည့်ဖို့ နှိပ်လိုက်ပါ</p>
+    </div>
+
+    <!-- Revealed memory page -->
+    <div class="memory-content" id="memoryContent" hidden>
+      <section class="memory-hero">
+        <span class="memory-kicker" id="memoryMomentBadge">နှစ်ပတ်လည် အမှတ်တရ</span>
+        <h1 class="memory-names" id="memoryNames">မင်းထက် <span>+</span> သဇင်</h1>
+        <p class="memory-since" id="memorySince">၁၄ ဖေဖော်ဝါရီ ၂၀၂၂ ကတည်းက</p>
+
+        <div class="memory-counter-card" data-reveal-item>
+          <span class="counter-caption">ကျွန်တော်တို့ အတူရှိခဲ့တာ</span>
+          <div class="counter-grid" id="memoryCounter">
+            <div class="counter-unit"><strong id="memoryYears">၄</strong><span>နှစ်</span></div>
+            <div class="counter-divider" aria-hidden="true"></div>
+            <div class="counter-unit"><strong id="memoryMonths">၉</strong><span>လ</span></div>
+            <div class="counter-divider" aria-hidden="true"></div>
+            <div class="counter-unit"><strong id="memoryDays">၂၃</strong><span>ရက်</span></div>
+          </div>
+          <p class="counter-note">တစ်နေ့ပြီးတစ်နေ့ ချစ်ခြင်းတွေ ပိုလာတယ်။</p>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span>အောက်ကို ဆွဲကြည့်ပါ</span>
+          <span class="scroll-cue-line"></span>
+        </div>
+      </section>
+
+      <section class="memory-section memory-gallery-section" aria-labelledby="galleryTitle">
+        <div class="memory-section-heading">
+          <span class="memory-section-icon" aria-hidden="true">📸</span>
+          <h2 id="galleryTitle">အမှတ်တရ ပုံလေးတွေ</h2>
+          <p>ဒီပုံတွေထဲမှာ ကျွန်တော်တို့ရဲ့ ရယ်သံတွေ ရှိတယ်။</p>
+        </div>
+        <div class="memory-photos" id="memoryPhotos"></div>
+      </section>
+
+      <section class="memory-section memory-messages-section" aria-labelledby="messagesTitle">
+        <div class="memory-section-heading">
+          <span class="memory-section-icon" aria-hidden="true">💌</span>
+          <h2 id="messagesTitle">မင်းအတွက် စကားလေးတွေ</h2>
+          <p>နှလုံးသားထဲက စကားလုံးလေးတွေ။</p>
+        </div>
+        <div class="memory-messages" id="memoryMessages"></div>
+      </section>
+
+      <section class="memory-closing">
+        <div class="closing-heart" aria-hidden="true">🤍</div>
+        <p class="closing-kicker">ငါ့ချစ်သူအတွက်</p>
+        <h2 class="closing-line" id="memoryClosing">Happy Anniversary ချစ်လေး 🤍</h2>
+        <p class="closing-sub">နောက်ထပ် အမှတ်တရတွေ ဖန်တီးဖို့ အမြဲ အသင့်ရှိနေမယ်။</p>
+        <button class="btn btn-primary btn-reply" type="button" id="replyButton">
+          <span aria-hidden="true">💌</span> စာပြန်မယ်
+        </button>
+        <p class="memory-made-with">Love Birds <b>MM</b> နဲ့ ဖန်တီးထားပါတယ်</p>
+      </section>
+    </div>
+
+    <!-- Small reply modal -->
+    <div class="modal" id="replyModal" hidden>
+      <div class="modal-backdrop" data-close-reply></div>
+      <div class="reply-card" role="dialog" aria-modal="true" aria-labelledby="replyTitle">
+        <button class="modal-close" type="button" id="closeReply" aria-label="စာပြန်ပုံးကို ပိတ်မည်">×</button>
+        <div class="reply-icon" aria-hidden="true">💌</div>
+        <h2 id="replyTitle">စာလေးပြန်မယ်</h2>
+        <p class="reply-lead">မင်းရဲ့ ခံစားချက်လေးတွေ ရေးထားခဲ့ပါ။</p>
+
+        <form id="replyForm" novalidate>
+          <label class="sr-only" for="replyText">စာပြန်ရန် စာသား</label>
+          <textarea class="reply-textarea" id="replyText" rows="4" maxlength="300" placeholder="မင်းအတွက် စကားလေးရေးပါ..."></textarea>
+          <p class="reply-error" id="replyError" hidden>စာလေးတစ်ကြောင်း ရေးပေးပါ။</p>
+          <button class="btn btn-primary btn-full" type="submit">ပို့မယ် 💗</button>
+        </form>
+
+        <div class="reply-success" id="replySuccess" hidden>
+          <div class="success-heart" aria-hidden="true">💗</div>
+          <h3>စာလေး ပို့ပြီးပါပြီ</h3>
+          <p>ချစ်ခြင်းတွေ ပြန်လည်ရောက်ရှိပါစေ။</p>
+          <button class="btn btn-secondary btn-full" type="button" id="replyDone">ပြန်ထွက်မယ်</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared status message -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastIcon" aria-hidden="true">💕</span>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
